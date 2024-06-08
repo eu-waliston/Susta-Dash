@@ -1,0 +1,95 @@
+@import "../../Utils/Variables.scss";
+
+.menu--component {
+    top: 0;
+    background-color: $menu-color;
+    width: 15%;
+    height: 100vh;
+    z-index: 1;
+    position: absolute;
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+
+    .home--icon {
+        color: #fff;
+        font-size: 30px;
+        position: relative;
+        margin-left: 10%;
+        top: 5%;
+    }
+
+    .menu--list {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        top: 30%;
+        
+        .links {
+            font-family: $default-font;
+            margin-bottom: 50px;
+            margin-left: 10%;
+            list-style: none;
+            color: #fff;
+            text-decoration: none;
+            font-size: 17px;
+            
+            
+            .icons {
+                color: #fff;
+                font-size: 30px;
+                margin-right: 20px;
+                top: 7px;
+                position: relative;
+            }
+        }
+    }
+}
+
+.menu--component--toggled {
+    top: 0;
+    background-color: $menu-color;
+    width: 5%;
+    height: 100vh;
+    z-index: 1;
+    position: absolute;
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+
+    .home--icon {
+        color: #fff;
+        font-size: 30px;
+        position: relative;
+        margin-left: 30%;
+        top: 5%;
+    }
+
+    .menu--list {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        top: 30%;
+        
+        .links {
+            font-family: $default-font;
+            margin-bottom: 50px;
+            margin-left: 30%;
+            list-style: none;
+            color: #fff;
+            text-decoration: none;
+            font-size: 17px;
+            
+            
+            .icons {
+                color: #fff;
+                font-size: 30px;
+                margin-right: 20px;
+                top: 7px;
+                position: relative;
+            }
+
+            span {
+                display: none;
+            }
+        }
+    } 
+}

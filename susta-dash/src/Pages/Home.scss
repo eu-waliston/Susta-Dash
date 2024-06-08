@@ -1,0 +1,13 @@
+@import "../Utils/Variables.scss";
+
+.home--page {
+    width: $default-width;
+    height: $default-height;
+
+    h1, p {
+        font-family: $default-font;
+        position: relative;
+        margin-left: 15%;
+        top: 5%;
+    }
+}
