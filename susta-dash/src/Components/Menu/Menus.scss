@@ -9,6 +9,7 @@
     position: absolute;
     border-top-right-radius: 30px;
     border-bottom-right-radius: 30px;
+    transition: all .5s;
 
     .home--icon {
         color: #fff;
@@ -24,6 +25,7 @@
         position: relative;
         top: 30%;
         
+        
         .links {
             font-family: $default-font;
             margin-bottom: 50px;
@@ -32,6 +34,7 @@
             color: #fff;
             text-decoration: none;
             font-size: 17px;
+            transition: all .8s;
             
             
             .icons {
@@ -54,6 +57,7 @@
     position: absolute;
     border-top-right-radius: 30px;
     border-bottom-right-radius: 30px;
+    transition: all .5s;
 
     .home--icon {
         color: #fff;

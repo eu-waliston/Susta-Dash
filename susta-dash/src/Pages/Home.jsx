@@ -5,10 +5,9 @@ import Menu from "../Components/Menu/Menu";
 const Home = () => {
   return (
     <div className="home--page">
-      <h1>Monior de Atividades diárias</h1>
+      <h1>Painel de atividades diárias</h1>
       <p>
-        acompanhe aqui os principaius robos sua hora de execução ae algumas
-        informações adicionais{" "}
+        acompanhe aqui os principais robôs que monitoramos diariamente sua hora de execução
       </p>
       <Menu />
     </div>
