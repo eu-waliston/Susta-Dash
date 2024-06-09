@@ -5,11 +5,13 @@
     //height: $default-height;
     background-color: $dash-color;
     
-
+    h1 {
+        font-size: 3rem;
+    }
     h1, p {
         font-family: $default-font;
         position: relative;
         margin-left: 10%;
-        top: 5%;
+        top: 60px;
     }
 }
