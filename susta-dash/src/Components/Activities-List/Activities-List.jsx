@@ -7,7 +7,7 @@ const ActivitiesList = () => {
         <div className="Activities-List">
             <div className="page--notice">
                 <img src={Logo_rb} alt="robo logo" className="logo-rb"/>
-                <h2>Próximas Execuções</h2>
+                <h2>Próximas <br /> Execuções</h2>
             </div>
             <div className="executions">
                 <div className="robot">
