@@ -1,15 +1,16 @@
 @import "../../Utils/Variables.scss";
 
 .menu--component {
+    position: fixed !important;
     top: 0;
+    left: 0;
     background-color: $menu-color;
     width: 15%;
     height: 100vh;
     z-index: 1;
-    position: absolute;
+    transition: all .5s;
     border-top-right-radius: 30px;
     border-bottom-right-radius: 30px;
-    transition: all .5s;
 
     .home--icon {
         color: #fff;
@@ -54,7 +55,7 @@
     width: 5%;
     height: 100vh;
     z-index: 1;
-    position: absolute;
+    position: fixed;
     border-top-right-radius: 30px;
     border-bottom-right-radius: 30px;
     transition: all .5s;

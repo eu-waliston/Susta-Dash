@@ -20,10 +20,10 @@ const Menu = () => {
         onClick={() => handleClick()}
       ></i>
       <div className="menu--list">
-        <Link className="links">
+        <Link className="links" to={"/"}>
           <RiHome5Fill className="icons" /> <span>Inicio</span>
         </Link>
-        <Link className="links">
+        <Link className="links" to={"/dicas"}>
           <FaPlusSquare className="icons" /> <span>Dicas</span>
         </Link>
       </div>

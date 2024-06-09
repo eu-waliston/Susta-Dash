@@ -2,7 +2,9 @@
 
 .home--page {
     width: $default-width;
-    height: $default-height;
+    //height: $default-height;
+    background-color: $dash-color;
+    
 
     h1, p {
         font-family: $default-font;

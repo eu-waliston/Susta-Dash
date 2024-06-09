@@ -1,6 +1,7 @@
 import React from "react";
 import "./Home.scss";
 import Menu from "../Components/Menu/Menu";
+import VMs from "../Components/VMs/VMs";
 
 const Home = () => {
   return (
@@ -10,6 +11,7 @@ const Home = () => {
         acompanhe aqui os principais robôs que monitoramos diariamente sua hora de execução
       </p>
       <Menu />
+      <VMs />
     </div>
   );
 };
