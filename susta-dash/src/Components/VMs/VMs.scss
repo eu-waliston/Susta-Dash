@@ -12,9 +12,9 @@
 
 
     .VMs {
-        background-color: rgba(224, 206, 224, 0.664);
-        width: 250px;
-        height: 290px;
+        background-color: rgba(204, 197, 204, 0.664);
+        width: 260px;
+        height: 300px;
         display: grid;
         justify-content: center;
         align-items: center;
@@ -23,10 +23,13 @@
         border-radius: 10px;
         margin-left: 60px;
         margin-top: 50px;
+        margin-bottom: -30px;
 
         .logo-img {
-            width: 160px;
+            width: 180px;
             margin-left: 5px;
+            margin-top: -10px;
+            margin-bottom: -30px;
         }
 
         h2,h3 {
@@ -48,9 +51,11 @@
             }
         }
 
+        
+
         button {
-            height: 35px;
-            width: 80px;
+            height: 40px;
+            width: 100px;
             margin-left: 25%;
 
             border: none;
@@ -58,6 +63,8 @@
 
             font-weight: 700;
             margin-bottom: 10px;
+
+            border-radius: 10px;
 
             background-color: #000;
             color: #fff;
@@ -70,5 +77,8 @@
                 color: #000000;
             }
         }
+    }
+    .space {
+        margin-bottom: 30px;
     }
 }

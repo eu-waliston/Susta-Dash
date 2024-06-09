@@ -2,6 +2,7 @@ import React from "react";
 import "./Home.scss";
 import Menu from "../Components/Menu/Menu";
 import VMs from "../Components/VMs/VMs";
+import ActivitiesList from "../Components/Activities-List/Activities-List";
 
 const Home = () => {
   return (
@@ -11,7 +12,9 @@ const Home = () => {
         acompanhe aqui os principais robôs que monitoramos diariamente sua hora de execução
       </p>
       <Menu />
+      <ActivitiesList/>
       <VMs />
+      
     </div>
   );
 };
